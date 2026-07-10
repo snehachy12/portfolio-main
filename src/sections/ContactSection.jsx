@@ -61,7 +61,7 @@ export default function ContactSection({ onEgg }) {
           <div style={{ display: "flex", flexDirection: "column" }}>
             {[
               { label: "GitHub", sub: "@snehachy12", href: "https://github.com/snehachy12", note: "code lives here" },
-              { label: "LinkedIn", sub: "sneha-choudhary", href: "https://linkedin.com/in/sneha-choudhary", note: "professional transmission" },
+              { label: "LinkedIn", sub: "sneha-choudhary", href: "https://www.linkedin.com/in/sneha-choudhary-0aaa46260/", note: "professional transmission" },
               { label: "Email", sub: "sneha.p.chy04@gmail.com", href: "copy", note: null },
             ].map((l, i) => {
               const isCopy = l.href === "copy";
