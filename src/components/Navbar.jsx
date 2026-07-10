@@ -61,7 +61,7 @@ export default function Navbar() {
 
           <div style={{ width: 1, height: 18, background: C.border, margin: "0 0.6rem" }} />
 
-          <motion.a href="/resume/Sneha_Choudhary_Resume.pdf" download
+          <motion.a href="/resume/sneha-resume.pdf" download
             whileHover={{ scale: 1.04, background: C.lime, color: C.bg }}
             whileTap={{ scale: 0.94 }}
             transition={{ duration: 0.15 }}
