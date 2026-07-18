@@ -234,7 +234,7 @@ export default function HeroSection() {
               position: "relative", zIndex: 5
             }}
           >
-            I build full-stack web applications<br />
+            I build full-stack web<br />
             with the{" "}
             <em style={{ fontStyle: "italic", color: C.lime, paddingRight: "10px" }}>MERN Stack.</em>
           </motion.h1>
@@ -269,7 +269,7 @@ export default function HeroSection() {
         >
           <StatChip value="3" label="Deployed Projects" />
           <StatChip value="3" label="Internships" />
-          <StatChip value="MERN + UI/UX" label="Design & Development" />
+          <StatChip value="MERN+UI/UX" label="Design & Development" />
           <StatChip value="33%" label="Bug Reduction" />
         </motion.div>
 
