@@ -234,9 +234,9 @@ export default function HeroSection() {
               position: "relative", zIndex: 5
             }}
           >
-            I design in Figma<br />
-            and build in{" "}
-            <em style={{ fontStyle: "italic", color: C.lime, paddingRight: "10px" }}>React.</em>
+            I build full-stack web applications<br />
+            with the{" "}
+            <em style={{ fontStyle: "italic", color: C.lime, paddingRight: "10px" }}>MERN Stack.</em>
           </motion.h1>
         </div>
 
@@ -269,7 +269,7 @@ export default function HeroSection() {
         >
           <StatChip value="3" label="Deployed Projects" />
           <StatChip value="3" label="Internships" />
-          <StatChip value="React + UI/UX" label="Design & Development" />
+          <StatChip value="MERN + UI/UX" label="Design & Development" />
           <StatChip value="33%" label="Bug Reduction" />
         </motion.div>
 
