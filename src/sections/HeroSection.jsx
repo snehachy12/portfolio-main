@@ -3,7 +3,7 @@ import { motion, AnimatePresence, useMotionValue, useSpring, useTransform } from
 import { C, F, EASE, SPRING } from "../constants/tokens";
 
 // ─── ROLES SWITCHER ───────────────────────────────────────────────────────────
-const ROLES = ["Frontend Developer", "UI/UX Designer", "React Engineer", "Design Engineer"];
+const ROLES = ["Frontend Developer", "UI/UX Designer", "React Engineer","MERN Stack Developer", "Design Engineer"];
 
 function RoleSwitcher() {
   const [idx, setIdx] = useState(0);
@@ -251,7 +251,7 @@ export default function HeroSection() {
             fontFamily: F.sans, fontSize: "1.05rem", color: "rgba(245,234,218,0.85)", 
             maxWidth: "620px", lineHeight: 1.7, margin: "1rem 0 0", fontWeight: 400 
           }}>
-            Final-year Computer Engineering student and frontend developer focused on creating responsive, user-friendly web experiences from design to deployment.
+            A Final-year Computer Engineering student and MERN Stack Developer building modern, scalable, and user-centric web applications with MongoDB, Express.js, React.js, and Node.js.
           </p>
         </motion.div>
 

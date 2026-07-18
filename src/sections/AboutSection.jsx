@@ -12,9 +12,9 @@ const EXPERIENCE = [
 ];
 
 const ROLES_LIST = [
-  "a UI/UX enthusiast",
-  "a curious product thinker",
-  "someone who cares about the little details",
+ "building scalable web applications",
+  "passionate about clean code",
+  "solving real-world problems",
   "always learning, always building",
 ];
 
@@ -148,7 +148,7 @@ export default function AboutSection() {
                 </div>
 
                 <motion.p initial={{ opacity: 0, y: 10 }} animate={vis ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.5, duration: 0.5 }} style={{ fontFamily: "'Caveat', cursive", fontSize: "1.3rem", color: C.rust, margin: "0 0 0.5rem", lineHeight: 1.4 }}>
-                  I'm a frontend developer<br />but I'm also...
+                  I'm a MERN Stack developer<br />but I'm also...
                 </motion.p>
                 <div style={{ display: "flex", flexDirection: "column", gap: "0.2rem" }}>
                   {ROLES_LIST.map((role, i) => (

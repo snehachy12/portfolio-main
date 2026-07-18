@@ -53,7 +53,8 @@ export default function ContactSection({ onEgg }) {
               </h2>
             </div>
             <p style={{ fontFamily: F.sans, fontSize: "1rem", color: "rgba(245,234,218,0.8)", maxWidth: "500px", lineHeight: 1.7, marginBottom: "3rem" }}>
-              Looking for frontend developer and UI/UX opportunities. I design thoughtful interfaces and build responsive experiences with React.
+              Open to MERN Stack Developer and UI/UX roles. I develop secure, scalable web applications using the MERN Stack while crafting intuitive and engaging user experiences.
+
             </p>
           </motion.div>
 
