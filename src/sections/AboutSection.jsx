@@ -195,7 +195,7 @@ export default function AboutSection() {
             <div style={{ marginTop: "4rem" }}>
               <span style={{ fontFamily: F.mono, fontSize: "0.8rem", color: C.lime, marginBottom: "1.2rem", display: "block" }}>STACK</span>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
-                {["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Figma", "Node.js", "Python", "Shadcn UI", "MongoDB"].map((skill) => (
+                {["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Figma", "Node.js", "Express.js", "Python", "Shadcn UI", "MongoDB"].map((skill) => (
                   <motion.span key={skill} whileHover={{ y: -2 }} style={{ fontFamily: F.mono, fontSize: "0.75rem", padding: "6px 14px", borderRadius: 3, border: "1px solid rgba(245,234,218,0.15)", color: "rgba(245,234,218,0.8)", cursor: "default" }}>
                     {skill}
                   </motion.span>

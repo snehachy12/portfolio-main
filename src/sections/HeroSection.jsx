@@ -267,7 +267,7 @@ export default function HeroSection() {
             position: "relative", zIndex: 5 
           }}
         >
-          <StatChip value="3" label="Deployed Projects" />
+          <StatChip value="3+" label="Deployed Projects" />
           <StatChip value="3" label="Internships" />
           <StatChip value="MERN+UI/UX" label="Design & Development" />
           <StatChip value="33%" label="Bug Reduction" />
