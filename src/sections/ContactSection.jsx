@@ -105,7 +105,7 @@ export default function ContactSection({ onEgg }) {
               <span style={{ fontFamily: F.mono, fontSize: "0.7rem", color: C.lime, letterSpacing: "0.1em" }}>AVAILABLE NOW</span>
             </div>
             <p style={{ fontFamily: F.sans, fontSize: "0.85rem", color: C.muted, lineHeight: 1.7, marginBottom: "1.5rem" }}>
-              Looking for full-time Frontend Developer or UI/UX opportunities. Open to remote and Mumbai-based roles.
+              Looking for full-time MERN Stack Developer or UI/UX opportunities. Open to remote and Mumbai-based roles.
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
               {["Responds within 24 hours", "Available to start immediately", "Open to remote & Mumbai-based roles"].map((item, i) => (

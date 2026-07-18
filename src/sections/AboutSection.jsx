@@ -139,7 +139,7 @@ export default function AboutSection() {
                 </motion.span>
 
                 <motion.h3 initial={{ opacity: 0, y: 20 }} animate={vis ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.2, duration: 0.8, ease: EASE }} style={{ fontFamily: F.display, fontSize: "clamp(1.75rem, 3.2vw, 2.7rem)", fontStyle: "italic", color: C.rust, lineHeight: 1.25, margin: "0 0 1.5rem", fontWeight: 400, maxWidth: "600px" }}>
-                  Over the past 3 years, I’ve gone from experimenting with code to designing and building interfaces I’m proud of.
+                 Over the past 3 years, I've grown from experimenting with code to designing, developing, and shipping products I'm proud of.
                 </motion.h3>
 
                 <div style={{ display: "flex", gap: 4, marginBottom: "1.8rem", alignItems: "center" }}>
